@@ -14,6 +14,7 @@ import {
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "All Tools", href: "/#tools" },
+  { label: "Guides", href: "/guides" },
   { label: "Features", href: "/#features" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },

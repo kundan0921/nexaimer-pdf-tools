@@ -46,6 +46,9 @@ export default function Footer() {
               <Link href="/#tools" className="hover:text-white">
                 PDF Tools
               </Link>
+              <Link href="/guides" className="hover:text-white">
+                PDF Guides
+              </Link>
               <Link href="/#features" className="hover:text-white">
                 Features
               </Link>
