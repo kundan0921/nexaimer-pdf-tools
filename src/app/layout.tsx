@@ -19,6 +19,9 @@ export const metadata: Metadata = {
     "Nexaimer PDF",
   ],
   metadataBase: new URL("https://tools.nexaimer.com"),
+  verification: {
+    google: "IZa30zma3D1FhTUqAKYKthnFRtKon2nuxuhYnKuKZQo",
+  },
 };
 
 export default function RootLayout({
