@@ -113,12 +113,13 @@ export async function compressPdf(
 
     const result = await runtime.exec(
       [
-        "/input.pdf",
-        "/output.pdf",
-        "--recompress-flate",
-        "--compression-level=9",
-        "--object-streams=generate",
-      ],
+  "--warning-exit-0",
+  "/input.pdf",
+  "/output.pdf",
+  "--recompress-flate",
+  "--compression-level=9",
+  "--object-streams=generate",
+],
       {
         files: [
           {
@@ -130,11 +131,11 @@ export async function compressPdf(
       }
     );
 
-    if (result.exitCode !== 0) {
-      throw new Error(
-        result.stderr || "QPDF could not process this PDF."
-      );
-    }
+    if (result.exitCode !== 0 && result.exitCode !== 3) {
+  throw new Error(
+    result.stderr || "QPDF could not process this PDF."
+  );
+}
 
     const outputFile = result.files.find(
       (output) => output.name === "/output.pdf"
@@ -169,9 +170,12 @@ export async function compressPdf(
       savedBytes,
       savedPercentage,
       isSmaller,
-      message: isSmaller
-        ? "PDF structurally optimized successfully."
-        : "This PDF is already optimized, or QPDF could not reduce its size.",
+      message:
+  result.exitCode === 3
+    ? "PDF processed with warnings. Please check the downloaded file."
+    : isSmaller
+      ? "PDF structurally optimized successfully."
+      : "This PDF is already optimized, or QPDF could not reduce its size.",
     };
   } finally {
     runtime.dispose();

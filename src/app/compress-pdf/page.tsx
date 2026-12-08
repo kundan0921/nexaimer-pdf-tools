@@ -15,7 +15,6 @@ import {
   Zap,
   AlertCircle,
 } from "lucide-react";
-import { compressPdf } from "@/lib/pdfCompression";
 
 const MAX_FILE_SIZE = 30 * 1024 * 1024;
 
@@ -90,7 +89,8 @@ export default function CompressPDFPage() {
     try {
       setStatus("Starting PDF optimization...");
 
-      const result = await compressPdf(selectedFile);
+      const { compressPdf } = await import("@/lib/pdfCompression");
+const result = await compressPdf(selectedFile);
 
       setStatus("Comparing PDF file sizes...");
 
