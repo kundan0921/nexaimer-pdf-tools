@@ -2,24 +2,24 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "JPG to PDF Online Free – Convert Images to PDF | Nexaimer",
+  title: "JPG to PDF Converter Online Free - Nexaimer",
   description:
-    "Convert multiple JPG and JPEG images into a single PDF document online for free. Arrange images, choose page size and orientation, and download your PDF using Nexaimer PDF Tools.",
+    "Convert JPG to PDF online for free. Combine up to 50 JPG images into one PDF, rearrange pages, choose A4 or landscape, and download securely.",
   keywords: [
     "JPG to PDF",
     "convert JPG to PDF",
-    "images to PDF",
     "JPEG to PDF converter",
-    "JPG to PDF online free",
-    "Nexaimer PDF Tools",
+    "images to PDF",
+    "free JPG to PDF converter",
+    "multiple JPG to PDF",
   ],
   alternates: {
     canonical: "https://tools.nexaimer.com/jpg-to-pdf",
   },
   openGraph: {
-    title: "JPG to PDF Online Free | Nexaimer PDF Tools",
+    title: "JPG to PDF Converter Online Free - Nexaimer",
     description:
-      "Turn multiple JPG images into one PDF document with our free online converter.",
+      "Combine multiple JPG images into one PDF for free with Nexaimer.",
     url: "https://tools.nexaimer.com/jpg-to-pdf",
     siteName: "Nexaimer PDF Tools",
     type: "website",
@@ -31,5 +31,5 @@ export default function JPGToPDFLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return <>{children}</>;
+  return children;
 }
