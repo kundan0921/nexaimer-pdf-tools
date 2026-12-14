@@ -600,7 +600,7 @@ export default function JpgToPdfPage() {
             <ul className="mt-4 list-disc space-y-2 pl-6">
               <li>
                 <a
-                  href="/merge"
+                  href="/merge-pdf"
                   className="font-medium text-blue-600 hover:underline"
                 >
                   Merge PDF
@@ -608,7 +608,7 @@ export default function JpgToPdfPage() {
               </li>
               <li>
                 <a
-                  href="/split"
+                  href="/split-pdf"
                   className="font-medium text-blue-600 hover:underline"
                 >
                   Split PDF
@@ -616,7 +616,7 @@ export default function JpgToPdfPage() {
               </li>
               <li>
                 <a
-                  href="/compress"
+                  href="/compress-pdf"
                   className="font-medium text-blue-600 hover:underline"
                 >
                   Compress PDF
